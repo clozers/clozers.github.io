@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 432" width="540" height="432" fill="none">
+  <title>A web application in three layers</title>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#4b8a9b" opacity=".43"/></pattern>
+    <path id="tile" d="M112 108 255 33Q270 25 285 33L428 108Q442 116 428 124L285 199Q270 207 255 199L112 124Q98 116 112 108Z"/>
+    <path id="side" d="M105 116v12q0 5 7 9l143 75q15 8 30 0l143-75q7-4 7-9v-12l-165 83Z"/>
+    <path id="rail" d="m125 143 115 60M415 141l-47 25"/>
+    <g id="port"><circle r="5" stroke="#74f0d3" stroke-width="1.5" fill="#081e31"/><circle r="2" fill="#74f0d3"/></g>
+    <pattern id="rows" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H12V12" stroke="#386586" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="10" y="10" width="520" height="412" fill="url(#dots)"/>
+  <g stroke="#467490" stroke-dasharray="3 6">
+    <path d="M270 4v420M47 145l446 233M47 378l446-233M107 114v207M433 114v207"/>
+    <use href="#tile" y="208"/>
+  </g>
+  <g stroke-width="1.5" stroke-linejoin="round">
+    <g transform="translate(0 180)" stroke="#638cc0">
+      <use href="#side" fill="#132e4b"/><use href="#tile" fill="#102b47"/>
+      <use href="#rail" stroke="#40649a"/>
+      <g transform="matrix(.91 .48 -.91 .48 270 45)">
+        <rect width="148" height="148" fill="url(#rows)" stroke="#457093" rx="6"/>
+        <g stroke="#90baf7" fill="#254c77"><ellipse cx="74" cy="74" rx="49" ry="47"/><ellipse cx="74" cy="74" rx="37" ry="35"/><ellipse cx="74" cy="74" rx="23" ry="21"/></g>
+      </g>
+    </g>
+    <g stroke="#6aa1de">
+      <path d="M209 232v63c0 35 122 35 122 0v-63" fill="#153857"/>
+      <path d="M209 252c0 35 122 35 122 0m-122 21c0 35 122 35 122 0" />
+      <path d="M227 286v6m8-3v6m-8 12v6m8-3v6" stroke="#72ead2" stroke-width="3"/>
+    </g>
+    <g transform="translate(0 90)" stroke="#6eacdc">
+      <use href="#side" fill="#163e5b"/><use href="#tile" fill="#153754"/>
+      <use href="#rail"/>
+      <g transform="matrix(.91 .48 -.91 .48 270 45)" stroke-linecap="round">
+        <rect width="148" height="148" rx="7" fill="#0a2440"/>
+        <path d="M20 24h76m-76 15h42M20 54h94M20 69h64M20 84h29m7 0h46M20 99h88m-88 15h44m-44 15h90" stroke-width="5" stroke="#669ed2"/>
+        <path d="M20 84h27m-27 30h30m14 0h29m15-30h16m-10 45h13" stroke-width="5" stroke="#80efce"/>
+      </g>
+    </g>
+    <path d="M156 151v57m228-57v57M156 240v58m228-58v58" stroke="#66b8bf" stroke-dasharray="4 5"/>
+    <use href="#port" x="156" y="208"/><use href="#port" x="384" y="208"/>
+    <g stroke="#71e5ce">
+      <use href="#side" fill="#155156"/><use href="#tile" fill="#0e414f"/>
+      <use href="#rail" stroke="#348c92"/>
+      <g transform="matrix(.95 .50 -.95 .50 270 39)">
+        <rect width="154" height="154" rx="9" fill="#092d40"/>
+        <path d="M0 28h154"/>
+        <g fill="#79edd3"><circle cx="13" cy="14" r="3"/><circle cx="24" cy="14" r="3"/><circle cx="35" cy="14" r="3"/></g>
+        <path d="m55 65-26 26 26 26m44-52 26 26-26 26M87 53l-20 76" stroke-width="8" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g stroke="#56aaa9"><path d="M385 90l52-28h67M143 187l-43-23H26M389 325l42 22h76"/></g>
+    <use href="#port" x="385" y="90"/><use href="#port" x="143" y="187"/><use href="#port" x="389" y="325"/>
+  </g>
+  <g fill="#a0eade" font-family="Consolas,monospace" font-size="15" letter-spacing="1.4">
+    <text x="504" y="52" text-anchor="end">BLADE</text>
+    <text x="26" y="154">LARAVEL</text>
+    <text x="507" y="337" text-anchor="end">MYSQL</text>
+  </g>
+</svg>
